@@ -1,0 +1,2 @@
+-keep class com.nexa.assistant.** { *; }
+-dontwarn org.json.**
